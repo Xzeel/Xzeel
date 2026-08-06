@@ -6,7 +6,7 @@
 
 <h3 align="center">Just 16 Y.O programmer who likes to try new things in the field of technology.</h3>
 <hr>
-<p><img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Xzeel&theme=nord&layout=compact&langs_count=10" alt="XzeelArcadia's Stats" draggable="false" /></p>
+<p><img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Xzeel&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="XzeelArcadia's Stats" draggable="false" /></p>
 
 - 🌱 I’m currently learning **Front-End, Discord Bot & Minecraft Servers**
 
@@ -55,6 +55,12 @@
   <a href="https://www.typescriptlang.org/" target="_blank">
   <img src=https://img.shields.io/badge/Typescript-%2FFFFFF.svg?color=FFFFFF&style=for-the-badge&logo=typescript&logoColor=000000&labelColor=7c9dc4 alt=C# style="margin-bottom: 5px;" />
   </a>
+  <a href="https://flutter.dev/" target="_blank">
+  <img src=https://img.shields.io/badge/Flutter-%2FFFFFF.svg?color=FFFFFF&style=for-the-badge&logo=flutter&logoColor=000000&labelColor=7c9dc4 alt=Flutter style="margin-bottom: 5px;" />
+  </a>
+  <a href="https://dart.dev/" target="_blank">
+  <img src=https://img.shields.io/badge/Dart-%2FFFFFF.svg?color=FFFFFF&style=for-the-badge&logo=dart&logoColor=000000&labelColor=7c9dc4 alt=Dart style="margin-bottom: 5px;" />
+  </a>
   <a href="https://nextjs.org/" target="_blank">
   <img src=https://img.shields.io/badge/Next-%2FFFFFF.svg?color=FFFFFF&style=for-the-badge&logo=next.js&logoColor=000000&labelColor=7c9dc4 alt=C# style="margin-bottom: 5px;" />
   </a>
@@ -85,11 +91,11 @@
   </a>
 </p>
 
-<p align="center"><img align="center" src="https://github-profile-trophy.vercel.app/?username=Xzeel&theme=nord&no-frame=false&no-bg=false&margin-w=4" alt="XzeelArcadia's Trophies" /> <br> </p>
+<p align="center"><img align="center" src="https://github-profile-trophy.vercel.app/?username=Xzeel&theme=dark&no-frame=false&no-bg=true&margin-w=4" alt="XzeelArcadia's Trophies" /> <br> </p>
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api?username=Xzeel&show_icons=true&theme=nord" alt="XzeelArcadia's Stats" /> <br> </p>
+<p align="center"><img align="center" src="https://github-readme-stats.shion.dev/api?username=Xzeel&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="XzeelArcadia's Stats" /> <br> </p>
 
-<p align="center"> <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=Xzeel&theme=nord" alt="XzeelArcadia's Stats" /> <br> </p>
+<p align="center"> <img align="center" src="https://streak-stats.demolab.com/?user=Xzeel&theme=dark&hide_border=false" alt="XzeelArcadia's Stats" /> <br> </p>
 
 <h2 style="font-weight: bold;" align="center">Discord Server</h2>
 <p align="center">
