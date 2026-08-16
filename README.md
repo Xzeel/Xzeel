@@ -8,7 +8,7 @@
 <hr>
 <p><img align="right" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Xzeel&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="XzeelArcadia's Stats" draggable="false" /></p>
 
-- 🌱 I’m currently learning **Front-End, Discord Bot & Minecraft Servers**
+- 🌱 I’m currently learning **Front-End & Mobile Dev**
 
 - 👨‍💻 All of my projects are available at [xzeelarcadia.vercel.app](https://xzeelarcadia.vercel.app/)
 
