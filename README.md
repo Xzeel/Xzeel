@@ -25,6 +25,6 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=xzeel&theme=github-dark&website=xzeelarcadia.vercel.app&x=xzeelarcadia&linkedin=in%2Fmoch-raihan-fadillah&mode=light" />
-    <img src="https://www.gitskins.com/api/section/social?username=xzeel&theme=github-dark&website=xzeelarcadia.vercel.app&x=xzeelarcadia&linkedin=in%2Fmoch-raihan-fadillah" alt="xzeel social section" />
+    <img src="https://www.gitskins.com/api/section/social?username=xzeel&theme=github-dark&website=xzeelarcadia.my.id&x=xzeelarcadia&linkedin=in%2Fmoch-raihan-fadillah" alt="xzeel social section" />
   </picture>
 </p>
