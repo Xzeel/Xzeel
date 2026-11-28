@@ -1,0 +1,174 @@
+{
+  "version": 1,
+  "login": "Xzeel",
+  "seed": "#8DB2C0",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "XzeelArcadia",
+    "subtitle": "Akárii.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "brand:javascript",
+        "label": "JavaScript"
+      },
+      {
+        "icon": "brand:typescript",
+        "label": "TypeScript"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "16 yo."
+      },
+      {
+        "icon": "local_fire_department",
+        "label": "Developer & Graphic Designer"
+      },
+      {
+        "icon": "deployed_code",
+        "label": "Founder of Lumistra Labs"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Interested in trying new things in the field of technology."
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech Stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:flutter",
+            "label": "Flutter"
+          },
+          {
+            "icon": "brand:supabase",
+            "label": "Supabase"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "public",
+        "url": "https://xzeelarcadia.my.id/"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/xzeelarcadia.id"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.gg/SnnbztmqyR"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "attach_money",
+        "label": "Donate (Indonesia only)",
+        "url": "https://saweria.co/XzeelArcadia",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/Xzeel?tab=repositories",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
