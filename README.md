@@ -8,9 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech Stack"></picture>
 
-<a href="https://github.com/Xzeel/NihonKui"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-nihonkui-dark.svg"><img src="assets/project-nihonkui-light.svg" width="49%" alt="NihonKui"></picture></a>&nbsp;<a href="https://github.com/Xzeel/LumiRand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lumirand-dark.svg"><img src="assets/project-lumirand-light.svg" width="49%" alt="LumiRand"></picture></a>
+<a href="https://github.com/Xzeel/Xzeel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-xzeel-dark.svg"><img src="assets/project-xzeel-light.svg" width="49%" alt="Xzeel"></picture></a>&nbsp;<a href="https://github.com/Xzeel/Aishia-Melody"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aishia-melody-dark.svg"><img src="assets/project-aishia-melody-light.svg" width="49%" alt="Aishia-Melody"></picture></a>
 
-<a href="https://github.com/Xzeel/lumiww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lumiww-dark.svg"><img src="assets/project-lumiww-light.svg" width="49%" alt="lumiww"></picture></a>&nbsp;<a href="https://github.com/Xzeel/Aishia-Melody"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-aishia-melody-dark.svg"><img src="assets/project-aishia-melody-light.svg" width="49%" alt="Aishia-Melody"></picture></a>
+<a href="https://github.com/Xzeel/lumiww"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lumiww-dark.svg"><img src="assets/project-lumiww-light.svg" width="49%" alt="lumiww"></picture></a>&nbsp;<a href="https://github.com/Xzeel/LumiRand"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-lumirand-dark.svg"><img src="assets/project-lumirand-light.svg" width="49%" alt="LumiRand"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

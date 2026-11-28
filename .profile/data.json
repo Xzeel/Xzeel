@@ -1,0 +1,444 @@
+{
+ "key": "9ec7b795",
+ "stars": 8,
+ "contributions": 605,
+ "repos": 21,
+ "followers": 15,
+ "languages": [
+  [
+   "TypeScript",
+   1168553
+  ],
+  [
+   "CSS",
+   39348
+  ],
+  [
+   "JavaScript",
+   25552
+  ],
+  [
+   "Python",
+   13619
+  ],
+  [
+   "Java",
+   12880
+  ],
+  [
+   "HTML",
+   10439
+  ],
+  [
+   "C#",
+   6624
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 7,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 6
+ },
+ "pins": [
+  {
+   "name": "Xzeel",
+   "url": "https://github.com/Xzeel/Xzeel",
+   "text": "Building things. Teaching minds. Where code meets creativity.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Aishia-Melody",
+   "url": "https://github.com/Xzeel/Aishia-Melody",
+   "text": "A Discord music bot with high-quality audio playback and various music commands.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "discord-bot",
+    "discord",
+    "discordjs",
+    "aishiamelody"
+   ]
+  },
+  {
+   "name": "lumiww",
+   "url": "https://github.com/Xzeel/lumiww",
+   "text": "App kecil buat bantu mutusin \"harus ngapain sekarang\" saat lagi bosan, laper, males mikir, butuh semangat, atau pengen sedih-sedihan sebentar.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "LumiRand",
+   "url": "https://github.com/Xzeel/LumiRand",
+   "text": "A simple and modern group randomizer. Export the result board as an image.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "group-randomizer",
+    "lumirand",
+    "modern-ui"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "NihonKui",
+   "url": "https://github.com/Xzeel/NihonKui",
+   "text": "Suka anime atau berencana liburan ke Jepang? Uji kemampuan bahasa Jepangmu sekarang! Kuis seru dengan soal hiragana, katakana, kanji, dan kosakata. Gratis, tanpa daftar, langsung main!",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "japanese-quiz",
+    "modern-ui"
+   ]
+  },
+  {
+   "name": "lumiww",
+   "url": "https://github.com/Xzeel/lumiww",
+   "text": "App kecil buat bantu mutusin \"harus ngapain sekarang\" saat lagi bosan, laper, males mikir, butuh semangat, atau pengen sedih-sedihan sebentar.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "AI-Design-Skills",
+   "url": "https://github.com/Xzeel/AI-Design-Skills",
+   "text": "A Markdown-based design system blueprint for locking down AI visuals, ensuring that UI components are always consistent and aesthetically pleasing without the need for repeated prompts.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "ai",
+    "design-skills"
+   ]
+  },
+  {
+   "name": "LumiRand",
+   "url": "https://github.com/Xzeel/LumiRand",
+   "text": "A simple and modern group randomizer. Export the result board as an image.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "group-randomizer",
+    "lumirand",
+    "modern-ui"
+   ]
+  },
+  {
+   "name": "XRPLD-Class",
+   "url": "https://github.com/Xzeel/XRPLD-Class",
+   "text": "A class structure built with Vite.js. Cool modern animated UI.",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "xrplderise",
+    "class-structure",
+    "modern-ui"
+   ]
+  },
+  {
+   "name": "Aishia-Melody",
+   "url": "https://github.com/Xzeel/Aishia-Melody",
+   "text": "A Discord music bot with high-quality audio playback and various music commands.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "discord-bot",
+    "discord",
+    "discordjs",
+    "aishiamelody"
+   ]
+  },
+  {
+   "name": "XzeelCore",
+   "url": "https://github.com/Xzeel/XzeelCore",
+   "text": "XzeelCore is an essential library plugin designed to streamline and enhance the development process for my plugins. XzeelCore significantly reduces the time and effort needed to create and maintain plugins across multiple versions of Minecraft.",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": [
+    "minecraft-plugin",
+    "minecraft-server",
+    "java",
+    "xzeelcore"
+   ]
+  },
+  {
+   "name": "Mochi",
+   "url": "https://github.com/Xzeel/Mochi",
+   "text": "A Minecraft plugin that focuses on ease of navigation and social interaction among players on the server.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "minecraft-plugin-dev",
+    "mochi",
+    "utilities"
+   ]
+  },
+  {
+   "name": "LumiX",
+   "url": "https://github.com/Xzeel/LumiX",
+   "text": "An Immersive Cinematic Death System and the Indonesian Minecraft Series “Laper Hardcore”.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "lhc",
+    "minecraft-plugin-dev",
+    "laperhardcore"
+   ]
+  },
+  {
+   "name": "lumijs",
+   "url": "https://github.com/Xzeel/lumijs",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "michigo",
+   "url": "https://github.com/Xzeel/michigo",
+   "text": "Japanese Language Learning App: Levels N5–N1. 🌸📚",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "japanese",
+    "learning-app",
+    "michigo"
+   ]
+  },
+  {
+   "name": "flowzen",
+   "url": "https://github.com/Xzeel/flowzen",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "pweb-biodata",
+   "url": "https://github.com/Xzeel/pweb-biodata",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "xi-rpl-d-studio",
+   "url": "https://github.com/Xzeel/xi-rpl-d-studio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Lumilator",
+   "url": "https://github.com/Xzeel/Lumilator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "calculator",
+    "python"
+   ]
+  },
+  {
+   "name": "ASAS-Genap-Kelas-X",
+   "url": "https://github.com/Xzeel/ASAS-Genap-Kelas-X",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": [
+    "asas",
+    "d2ppl",
+    "asas-d2ppl"
+   ]
+  },
+  {
+   "name": "Heartlify",
+   "url": "https://github.com/Xzeel/Heartlify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "KKAPython",
+   "url": "https://github.com/Xzeel/KKAPython",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "kka",
+    "python"
+   ]
+  },
+  {
+   "name": "LyricsPython",
+   "url": "https://github.com/Xzeel/LyricsPython",
+   "text": "A song lyric displayed on the terminal using Python with custom colors that can be changed as you wish.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "python",
+    "songlyrics"
+   ]
+  },
+  {
+   "name": "UKK-Semester-Ganjil-Akhir-Kelas-X",
+   "url": "https://github.com/Xzeel/UKK-Semester-Ganjil-Akhir-Kelas-X",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C#",
+   "topics": [
+    "d2ppl",
+    "ukk-d2ppl"
+   ]
+  },
+  {
+   "name": "Xzeel",
+   "url": "https://github.com/Xzeel/Xzeel",
+   "text": "Building things. Teaching minds. Where code meets creativity.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
