@@ -1,7 +1,7 @@
 {
- "key": "fd26698",
+ "key": "3df02c5d",
  "stars": 8,
- "contributions": 553,
+ "contributions": 523,
  "repos": 22,
  "followers": 15,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 6
  },
  "pins": [
