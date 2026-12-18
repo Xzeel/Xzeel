@@ -1,5 +1,5 @@
 {
- "key": "d454aad3",
+ "key": "c46109b2",
  "stars": 8,
  "contributions": 533,
  "repos": 23,
@@ -303,7 +303,12 @@
    "fork": false,
    "stars": 0,
    "language": "Java",
-   "topics": []
+   "topics": [
+    "java",
+    "minecraft",
+    "mod",
+    "liminalia"
+   ]
   },
   {
    "name": "Mochi",
