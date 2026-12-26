@@ -1,7 +1,7 @@
 {
   "version": 1,
   "login": "Xzeel",
-  "seed": "#8DB2C0",
+  "seed": "#8EB3C1",
   "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
@@ -158,8 +158,8 @@
     "items": [
       {
         "icon": "attach_money",
-        "label": "Donate (Indonesia only)",
-        "url": "https://saweria.co/XzeelArcadia",
+        "label": "Donate",
+        "url": "https://sociabuzz.com/xzeelarcadia",
         "style": "filled"
       },
       {
