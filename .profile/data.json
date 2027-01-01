@@ -1,5 +1,5 @@
 {
- "key": "dc3aa676",
+ "key": "e67f213c",
  "stars": 8,
  "contributions": 580,
  "repos": 25,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 6
  },
  "pins": [
